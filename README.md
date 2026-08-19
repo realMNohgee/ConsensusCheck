@@ -1,4 +1,5 @@
 # ConsensusCheck 🧪
+![CI](https://github.com/realMNohgee/consensuscheck/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Fact-stability checker across multiple agent runs.** Run the same agent N times on the same input. Stable facts = truth. Volatile facts = likely hallucinations.
 
